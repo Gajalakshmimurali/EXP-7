@@ -30,14 +30,12 @@ return certificates[certHash];
 }
 ```
 # Expected Output:
-```
-● When the university issues a certificate, it gets stored as a hash.
-● A student or employer can verify the certificate by entering the details.
-● If valid, it returns true; otherwise, false.
-High-Level Overview:
-● Used to prevent fake certificates.
-● Enables quick verification by employers or other institutions.
-● Shows how blockchain can be used in education and credential verification.
-```
+
+<img width="1917" height="1055" alt="image" src="https://github.com/user-attachments/assets/6995b3a0-98f4-48cb-affb-34961adb2af2" />
+
+<img width="1917" height="1052" alt="image" src="https://github.com/user-attachments/assets/9d11d511-f265-434b-884f-93b049727d98" />
+
+
 # Result:
 
+Successfully, developed a smart contract for issuing and verifying academic certificates on Ethereum, preventing forgery and ensuring authenticity.
